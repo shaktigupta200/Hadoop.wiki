@@ -1,4 +1,4 @@
-![](https://github.com/shaktigupta200/saltstack/hadoopoverview.png )Welcome to the Hadoop wiki!
+![](https://github.com/shaktigupta200/saltstack/blob/master/hadoopoverview.png )Welcome to the Hadoop wiki!
 
 
 <u>**Hadoop Nodes**</u> <br/>
