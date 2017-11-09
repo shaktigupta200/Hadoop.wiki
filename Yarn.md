@@ -1,0 +1,1 @@
+Apache Hadoop YARN (Yet Another Resource Negotiator) is a cluster management technology.
