@@ -1,5 +1,5 @@
 <b> Hadoop Ecosystem </b> <br/>
-<img src="https://github.com/shaktigupta200/saltstack/blob/master/hadoopoverview.png" alt="Haddop Ecosystem" height="600px" width="800px"/>
+<img src="https://github.com/shaktigupta200/saltstack/blob/master/hadoopoverview.png" alt="Haddop Ecosystem" height="400px" width="800px"/>
 
 <u>**Hadoop Nodes**</u> <br/>
 1. Name node
